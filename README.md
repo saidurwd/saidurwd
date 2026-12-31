@@ -25,6 +25,19 @@ The source of my personal website, with a custom admin panel, a blog, project ca
 
 - **Stack:** Laravel 13, PHP 8.4, MySQL, Tailwind CSS 4, Alpine.js
 
+## Private projects
+The source code for these is private.
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Bhitti** | ERP for businesses in Bangladesh, including finance, purchasing and sales | Laravel 13, PostgreSQL |
+| **Tila** | ERP for tea gardens, from the estate through to auction | Laravel 13, Livewire, PostgreSQL |
+| **Sarothi** | Vehicle management for companies with multiple branches | Laravel 13, PostgreSQL |
+| **Rajkosh** | VAT management software for Bangladesh, in development | Laravel, PostgreSQL |
+| **Resorva** | Resort management: bookings, front office, billing, restaurant, accounting and payroll | Laravel, MySQL, Redis |
+| **iHisab** | Personal finance, budgets and retirement planning | Laravel |
+| **Schematic Science** | Editor for creating scientific figures | TypeScript, React, Fastify, PostgreSQL |
+
 ## What I work with
 
 | Area | Tools and experience |
