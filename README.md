@@ -15,11 +15,6 @@ A bilingual (English and Bangla) e-commerce platform for Bangladesh, selling phy
 - Automated checks for code style, static analysis, tests, end-to-end flows and page performance
 - **Stack:** Laravel 13, Blade, Tailwind CSS 4, Alpine.js, MariaDB, Redis
 
-### [WorkSphere](https://github.com/saidurwd/WorkSphere)
-A work management platform that brings projects, tasks, meetings, obligations and to-dos into one place.
-
-- **Stack:** Laravel 13, Filament 5, Sanctum, modular architecture
-
 ### [saidur-rahman.com](https://github.com/saidurwd/saidur-rahman)
 The source of my personal website, with a custom admin panel, a blog, project case studies and two-factor sign-in.
 
@@ -36,6 +31,7 @@ The source code for these is private.
 | **Rajkosh** | VAT management software for Bangladesh, in development | Laravel, PostgreSQL |
 | **Resorva** | Resort management: bookings, front office, billing, restaurant, accounting and payroll | Laravel, MySQL, Redis |
 | **iHisab** | Personal finance, budgets and retirement planning | Laravel |
+| **WorkSphere** | Work management: projects, tasks, meetings, obligations and to-dos | Laravel 13, Filament 5 |
 | **Schematic Science** | Editor for creating scientific figures | TypeScript, React, Fastify, PostgreSQL |
 
 ## What I work with
