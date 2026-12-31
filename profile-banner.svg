@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Saidur Rahman, Head of IT, Dhaka, Bangladesh">
+  <rect width="1280" height="320" fill="#0F2A43"/>
+  <rect y="310" width="1280" height="10" fill="#2BB3A3"/>
+  <g font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif">
+    <text x="74" y="131" font-size="64" font-weight="700" fill="#FFFFFF">Saidur Rahman</text>
+    <text x="74" y="186" font-size="28" fill="#2BB3A3" xml:space="preserve">Head of IT  |  Software Engineering  |  ERP  |  Infrastructure</text>
+    <text x="74" y="238" font-size="24" fill="#C9D6E2" xml:space="preserve">21+ years in enterprise IT  ·  Dhaka, Bangladesh</text>
+  </g>
+</svg>
